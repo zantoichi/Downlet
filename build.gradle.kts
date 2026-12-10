@@ -359,11 +359,11 @@ abstract class PackageWindowsSingleExeTask
     }
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
-    id("org.jetbrains.compose") version "1.12.2"
+    kotlin("jvm") version "2.5.0"
+    id("org.jetbrains.kotlin.plugin.compose") version "2.5.0"
+    id("org.jetbrains.compose") version "1.13.0"
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("dev.detekt") version "2.0.0-alpha.7"
 }
 
 repositories {
@@ -376,19 +376,19 @@ dependencies {
     implementation(compose.desktop.currentOs) {
         exclude(group = "org.jetbrains.compose.material")
     }
-    implementation("org.jetbrains.jewel:jewel-int-ui-standalone:0.42.0-263.7307.200") {
+    implementation("org.jetbrains.jewel:jewel-int-ui-standalone:0.43.0-263.8311.190") {
         exclude(group = "org.jetbrains.intellij.deps.kotlinx", module = "kotlinx-coroutines-core-jvm")
     }
-    implementation("org.jetbrains.jewel:jewel-int-ui-decorated-window:0.42.0-263.7307.200") {
+    implementation("org.jetbrains.jewel:jewel-int-ui-decorated-window:0.43.0-263.8311.190") {
         exclude(group = "org.jetbrains.intellij.deps.kotlinx", module = "kotlinx-coroutines-core-jvm")
     }
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     implementation("net.java.dev.jna:jna-platform:5.19.1")
     runtimeOnly("com.jetbrains.intellij.platform:icons:263.7307.211")
     testImplementation(kotlin("test"))
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
-    testImplementation("org.jetbrains.compose.ui:ui-test:1.12.2")
+    testImplementation("org.jetbrains.compose.ui:ui-test:1.13.0")
 }
 
 kotlin {
